@@ -1,65 +1,80 @@
+<p align="center"><img src="./assets/header.svg" alt="Chris Tang, Salesforce Developer with a data science and AI background" width="100%"></p>
+
 # Hi there 👋 I'm Chris Tang (唐嘉宏)
 
-🎓 **Current Status**: MBA Student at NSYSU (National Sun Yat-sen University), expected to graduate in 2025.  
-💻 **Github**: [chrisj890926](https://github.com/chrisj890926)  
+💼 **Now**: Salesforce Developer  
+🎓 **Background**: MBA, National Sun Yat-sen University (NSYSU)  
+🌏 **Based in**: Taiwan
 
 ---
 
-## 🚀 About Me  
-- 🔍 Focused on **Data Science**, **Machine Learning**, and **Deep Learning**.
-- 📚 Passionate about applying advanced technology to **Legal Text Mining**, **AI Chatbot Development**, and **Financial Data Analysis**.
-- 🌟 Believer in continuous learning and practical problem-solving through **AI** and **LLMs (Large Language Models)**.
+## 🚀 About Me
+
+- 🔍 My roots are in **data science**, **machine learning** and **deep learning**.
+- 📚 I have applied them to **legal text mining**, **AI chatbots** and **financial data analysis**.
+- ☁️ At work I build on **Salesforce**. In my own time I build small apps and AI tools.
+- 🌟 I learn by building things and solving practical problems with **AI** and **LLMs**.
 
 ---
 
-## 🛠️ Skills and Technologies  
+## 📜 Certifications
 
-### Programming Languages:
-![Python](https://skillicons.dev/icons?i=python) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![HTML](https://skillicons.dev/icons?i=html) ![CSS](https://skillicons.dev/icons?i=css)
+![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Salesforce Certified](https://img.shields.io/badge/Salesforce_Certified-Data_360_Consultant-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 
-### Frameworks and Tools:
-![PyTorch](https://skillicons.dev/icons?i=pytorch) ![TensorFlow](https://skillicons.dev/icons?i=tensorflow) ![Docker](https://skillicons.dev/icons?i=docker) ![AWS](https://skillicons.dev/icons?i=aws)  
-
----
-
-## 📈 GitHub Stats  
-![Chris's GitHub Stats](https://github-readme-stats.vercel.app/api?username=chrisj890926&show_icons=true&theme=transparent)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chrisj890926&layout=compact&theme=transparent)
+| Certification | Issuer | Issued |
+| --- | --- | --- |
+| **Claude Certified Architect – Foundations** | Anthropic | Aug 2026 |
+| **Salesforce Certified Data 360 Consultant** | Salesforce | Oct 2026 |
 
 ---
 
-## 🏆 Selected Projects  
+## 🛠️ Skills and Technologies
 
-### [Text Mining with Antitrust Act](https://github.com/chrisj890926/Textmining_LLM)  
-- 使用 **LegalBERT** 和 **RAG pipeline**，對 9305 個美國反托拉斯案件進行文本分類與法官意見分析。
-- 完成知識圖譜建構，實現進入障礙相關段落的檢索與判例定位。  
+### AI and Data
 
-### [AI Bank Chatbot Optimization](https://github.com/chrisj890926/Fubon_AI_Bank)  
-- 開發支援 **多模態輸入** 的 AI 客服，整合深度學習 (ResNet101) 與 OCR 模型進行優化。
-- 實現完整的前後端整合，並部署至雲端，支援 68 類業務場景。  
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-5B2A86?style=for-the-badge) ![LLM](https://img.shields.io/badge/LLM-111111?style=for-the-badge)
 
-### [NSYSU Course Recommendation System](https://github.com/chrisj890926/Information-Retrieval)  
-- 使用 **Cosine Similarity**、**Cross-Encoder** 與 **Llama 2** 模型設計課程推薦演算法，提供量身定制的學習建議。
-- 開發登入系統與 **Chatbot**，優化用戶查詢體驗。
+### Salesforce
 
-### [Taiwan Financial Innovation Case Analysis](https://github.com/chrisj890926/taishin)  
-- 與台新銀行合作，針對 200 萬筆數據進行客戶行為分析與基金購買預測。
-- 使用 **LSTM**、**XGBoost** 等算法，結合 **KMeans** 與 **SMOTE** 平衡類別分布，最終獲得專案冠軍。
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white) ![Apex](https://img.shields.io/badge/Apex-1797C0?style=for-the-badge) ![LWC](https://img.shields.io/badge/LWC-0D9DDA?style=for-the-badge) ![Data 360](https://img.shields.io/badge/Data_360-5A3FC0?style=for-the-badge)
 
-### [Deep Learning Projects](https://github.com/chrisj890926/ML_Course)  
-- 使用 **PyTorch** 與 **TensorFlow**，完成 **CNN**、**影像分割**、**物件偵測** 等專案。
-- 研究模型如 **YOLOv8**，達成近 90% 準確率，並應用於 CIFAR10 與 VOC2007 數據集。  
+### Languages and Tools
+
+![Languages and tools](https://skillicons.dev/icons?i=py,js,html,css,docker,aws,git,github)
 
 ---
 
-## 🎯 Other Achievements  
-- **Kaggle Roman Numeral Classification**: 清理數據標籤，使用 Cleanlab 與外部數據提升泛化性，準確率高達 90%。  
-- **Stock Forecasting and Analysis**: 使用 **Prophet** 和 **TA-Lib** 分析股價趨勢，結合技術指標輔助投資決策。  
-- **Wine Quality Prediction**: 使用 **PyCaret** 選擇最佳模型，結合 **SMOTE** 與 **Boruta** 進行資料平衡與特徵選擇。
+## 🏆 Selected Projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| ⚖️ [**Text Mining with Antitrust Act**](https://github.com/chrisj890926/Textmining_LLM) | 對 9,305 個美國反托拉斯案件做文本分類與法官意見分析，並建構知識圖譜 | LegalBERT, RAG |
+| 🏦 [**Taiwan Financial Innovation Case**](https://github.com/chrisj890926/taishin) | 與台新銀行合作，用 200 萬筆數據分析客戶行為、預測基金購買，獲專案冠軍 | LSTM, XGBoost, KMeans, SMOTE |
+| 🎓 [**NSYSU Course Recommendation**](https://github.com/chrisj890926/Information-Retrieval) | 課程推薦系統，含登入與 Chatbot | Cosine Similarity, Cross-Encoder, Llama 2 |
+| 🧠 [**Deep Learning Projects**](https://github.com/chrisj890926/ML_DL_Relate-Project) | 影像分類、影像分割與物件偵測 | PyTorch, TensorFlow, YOLOv8 |
+| 🎙️ [**Speech to Employee Record**](https://github.com/chrisj890926/STT_EmployeeRecord) | 語音轉文字，再由 LLM 摘要成 JSON | Whisper, Ollama |
+| 📈 [**Stock Predict with LLM**](https://github.com/chrisj890926/Stock_Predict_LLM) | 用技術指標與 LLM 輔助預測美股、台股 | Prophet |
+| 🖱️ [**Cursor Buddy for Windows**](https://github.com/chrisj890926/cursor-buddy-windows) | 會跟著滑鼠跑的桌面小夥伴，免費下載 | C# |
+| 🤖 **AI Bank Chatbot** 🔒 | 支援多模態輸入的 AI 客服，涵蓋 68 類業務場景 | ResNet101, OCR |
+
+<details>
+<summary><b>🎯 More achievements</b></summary>
+
+- **Kaggle Roman Numeral Classification**: 用 Cleanlab 清理標籤並加入外部數據，準確率達 90%。
+- **Stock Forecasting and Analysis**: 用 Prophet 和 TA-Lib 分析股價趨勢。
+- **Wine Quality Prediction**: 用 PyCaret 選模型，結合 SMOTE 與 Boruta 做資料平衡與特徵選擇。
+
+</details>
 
 ---
 
-## 🌐 Let's Connect  
-- **Yourator**: [唐嘉宏 (Chris Tang)](https://www.yourator.co/r/2cd26f87-8d47-4eb7-88de-c55f3725e4a6)  
-- **Portfolio**: [GitHub Profile](https://github.com/chrisj890926)  
-- **Contact**: a0936904171@gmail.com  
+## 📈 GitHub Stats
+
+<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=chrisj890926&show_icons=true&theme=transparent" alt="GitHub stats" height="165"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chrisj890926&layout=compact&theme=transparent" alt="Top languages" height="165"></p>
+
+---
+
+## 🌐 Let's Connect
+
+- **Yourator**: [唐嘉宏 (Chris Tang)](https://www.yourator.co/r/2cd26f87-8d47-4eb7-88de-c55f3725e4a6)
+- **Contact**: a0936904171@gmail.com
