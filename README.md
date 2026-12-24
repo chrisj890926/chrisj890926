@@ -19,12 +19,13 @@
 
 ## 📜 Certifications
 
-![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Salesforce Certified](https://img.shields.io/badge/Salesforce_Certified-Data_360_Consultant-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+[![Claude Certified Architect](https://img.shields.io/badge/Claude_Certified_Architect-Foundations-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://www.credly.com/badges/b59e7c82-3c00-474a-96f1-3883ad00a53e) [![Salesforce Certified Data 360 Consultant](https://img.shields.io/badge/Salesforce_Certified-Data_360_Consultant-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://trailhead.salesforce.com/en/credentials/verification/) [![Salesforce Certified Platform Developer](https://img.shields.io/badge/Salesforce_Certified-Platform_Developer-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://trailhead.salesforce.com/en/credentials/verification/)
 
-| Certification | Issuer | Issued |
-| --- | --- | --- |
-| **Claude Certified Architect – Foundations** | Anthropic | Aug 2026 |
-| **Salesforce Certified Data 360 Consultant** | Salesforce | Oct 2026 |
+| Certification | Issuer | Issued | Verify |
+| --- | --- | --- | --- |
+| **Claude Certified Architect – Foundations** | Anthropic | Aug 2026 | [Credly badge](https://www.credly.com/badges/b59e7c82-3c00-474a-96f1-3883ad00a53e) |
+| **Salesforce Certified Data 360 Consultant** | Salesforce | Oct 2026 | [ID 8212318](https://trailhead.salesforce.com/en/credentials/verification/) |
+| **Salesforce Certified Platform Developer** | Salesforce | Apr 2025 | [ID 6079375](https://trailhead.salesforce.com/en/credentials/verification/) |
 
 ---
 
