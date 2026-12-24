@@ -76,5 +76,6 @@
 
 ## 🌐 Let's Connect
 
+- **LinkedIn**: [Jiahong Tang](https://www.linkedin.com/in/jiahong-tang-25a739272)
 - **Yourator**: [唐嘉宏 (Chris Tang)](https://www.yourator.co/r/2cd26f87-8d47-4eb7-88de-c55f3725e4a6)
 - **Contact**: a0936904171@gmail.com
