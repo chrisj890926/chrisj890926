@@ -65,8 +65,8 @@ My side project: a one-person studio where I build the things I want but can't f
 | Project | What it does | Built with |
 | --- | --- | --- |
 | ⚖️ **Text Mining with Antitrust Act** | 對 9,305 個美國反托拉斯案件做文本分類與法官意見分析，並建構知識圖譜 | LegalBERT, RAG |
-| 🏦 [**Taiwan Financial Innovation Case**](https://github.com/chrisj890926/taishin) | 與台新銀行合作，用 200 萬筆數據分析客戶行為、預測基金購買，獲專案冠軍 | LSTM, XGBoost, KMeans, SMOTE |
-| 🎓 **NSYSU Course Recommendation** | 課程推薦系統，含登入與 Chatbot | Cosine Similarity, Cross-Encoder, Llama 2 |
+| 🏦 [**Taiwan Financial Innovation Case**](https://github.com/chrisj890926/taishin) | 與台新銀行合作，分析客戶行為、預測基金購買 | XGBoost, Random Forest, Python |
+| 🎓 **NSYSU Course Recommendation** | 課程推薦系統，含登入與 Chatbot | Cosine Similarity |
 | 🧠 [**Deep Learning Projects**](https://github.com/chrisj890926/ML_DL_Relate-Project) | 影像分類、影像分割與物件偵測 | PyTorch, TensorFlow, YOLOv8 |
 | 🎙️ **Speech to Employee Record** | 語音轉文字，再由 LLM 摘要成 JSON | Whisper, Ollama |
 | 📈 [**Stock Predict with LLM**](https://github.com/chrisj890926/Stock_Predict_LLM) | 用技術指標與 LLM 輔助預測美股、台股 | Prophet |
