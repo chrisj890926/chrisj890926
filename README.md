@@ -45,6 +45,21 @@
 
 ---
 
+## 🎨 Side Project: Jesus Chris
+
+**[jesuschris.pages.dev](https://jesuschris.pages.dev/en/)** · [中文](https://jesuschris.pages.dev/)
+
+My side project: a one-person studio where I build the things I want but can't find. Free to use, in Chinese and English.
+我的 side project：一人工作室，把想要但找不到的東西做出來。免費使用，中英文都有。
+
+| Try it | What it does | 說明 |
+| --- | --- | --- |
+| 🐾 [Cursor Buddy](https://jesuschris.pages.dev/en/cursor-buddy/) | A little friend that follows your mouse, for Mac and Windows | 跟著滑鼠跑的桌面小夥伴 |
+| 🎮 [Mochi games](https://jesuschris.pages.dev/en/games/) | Ski, skydive or wander a small 3D Taipei in the browser | 在瀏覽器滑雪、跳傘、逛台北 101 |
+| 🧰 [Everyday tools](https://jesuschris.pages.dev/en/#tools) | Compare transport in Taiwan, split bills, find places nearby, or choose a computer, outfit, car or home | 查交通、分帳、找附近，幫你選電腦、穿搭、車和房 |
+
+---
+
 ## 🏆 Selected Projects
 
 | Project | What it does | Built with |
