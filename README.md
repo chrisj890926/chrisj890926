@@ -64,11 +64,11 @@ My side project: a one-person studio where I build the things I want but can't f
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| ⚖️ [**Text Mining with Antitrust Act**](https://github.com/chrisj890926/Textmining_LLM) | 對 9,305 個美國反托拉斯案件做文本分類與法官意見分析，並建構知識圖譜 | LegalBERT, RAG |
+| ⚖️ **Text Mining with Antitrust Act** | 對 9,305 個美國反托拉斯案件做文本分類與法官意見分析，並建構知識圖譜 | LegalBERT, RAG |
 | 🏦 [**Taiwan Financial Innovation Case**](https://github.com/chrisj890926/taishin) | 與台新銀行合作，用 200 萬筆數據分析客戶行為、預測基金購買，獲專案冠軍 | LSTM, XGBoost, KMeans, SMOTE |
-| 🎓 [**NSYSU Course Recommendation**](https://github.com/chrisj890926/Information-Retrieval) | 課程推薦系統，含登入與 Chatbot | Cosine Similarity, Cross-Encoder, Llama 2 |
+| 🎓 **NSYSU Course Recommendation** | 課程推薦系統，含登入與 Chatbot | Cosine Similarity, Cross-Encoder, Llama 2 |
 | 🧠 [**Deep Learning Projects**](https://github.com/chrisj890926/ML_DL_Relate-Project) | 影像分類、影像分割與物件偵測 | PyTorch, TensorFlow, YOLOv8 |
-| 🎙️ [**Speech to Employee Record**](https://github.com/chrisj890926/STT_EmployeeRecord) | 語音轉文字，再由 LLM 摘要成 JSON | Whisper, Ollama |
+| 🎙️ **Speech to Employee Record** | 語音轉文字，再由 LLM 摘要成 JSON | Whisper, Ollama |
 | 📈 [**Stock Predict with LLM**](https://github.com/chrisj890926/Stock_Predict_LLM) | 用技術指標與 LLM 輔助預測美股、台股 | Prophet |
 | 🖱️ [**Cursor Buddy for Windows**](https://github.com/chrisj890926/cursor-buddy-windows) | 會跟著滑鼠跑的桌面小夥伴，免費下載 | C# |
 | 🤖 **AI Bank Chatbot** 🔒 | 支援多模態輸入的 AI 客服，涵蓋 68 類業務場景 | ResNet101, OCR |
