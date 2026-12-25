@@ -56,6 +56,7 @@ My side project: a one-person studio where I build the things I want but can't f
 | --- | --- | --- |
 | 🐾 [Cursor Buddy](https://jesuschris.pages.dev/en/cursor-buddy/) | A little friend that follows your mouse, for Mac and Windows | 跟著滑鼠跑的桌面小夥伴 |
 | 🎮 [Mochi games](https://jesuschris.pages.dev/en/games/) | Ski, skydive or wander a small 3D Taipei in the browser | 在瀏覽器滑雪、跳傘、逛台北 101 |
+| 🐱 [Mochi World](https://github.com/chrisj890926/mochi-world) | Walk a cat around a small 3D Taipei, then travel to Hualien and Xiaoliuqiu | 帶貓咪逛 3D 台北，再去花蓮和小琉球旅行 |
 | 🧰 [Everyday tools](https://jesuschris.pages.dev/en/#tools) | Compare transport in Taiwan, split bills, find places nearby, or choose a computer, outfit, car or home | 查交通、分帳、找附近，幫你選電腦、穿搭、車和房 |
 
 ---
